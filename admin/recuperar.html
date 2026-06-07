@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar contraseña</title>
+
+    <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="/assets/plugins/bootstrap5/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/assets/css/admin-style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+</head>
+<body id="recuperar" class="d-flex align-items-center py-4 bg-body-tertiary">
+
+    <main class="main-recuperar w-100 m-auto">
+        <form id="form-recuperar" class="pb-2">
+            <h3 class="mb-4 fw-bold">🍏 ROTTEN APPLE</h3>
+            
+            <p class="h5 mb-3 fw-normal">Recuperar contraseña</p>
+
+            <div class="form-floating mb-1">
+                <input type="email" class="form-control" id="txt-correo" placeholder="Ingrese correo">
+                <label for="txt-correo">Correo</label>
+            </div>
+            <div class="form-floating mb-1">
+                <input type="password" class="form-control" id="txt-pass" placeholder="Ingrese contraseña">
+                <label for="txt-pass">Nueva contraseña</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="txt-re-pass" placeholder="Repita contraseña">
+                <label for="txt-re-pass">Repita nueva contraseña</label>
+            </div>
+
+            <div class="alert alert-danger alert-dismissible fade alerta-form d-none" role="alert">
+                <div class="alerta-contenido"></div>
+            </div>
+            
+            <button class="w-100 btn btn-lg btn-secondary" type="submit">Recuperar</button>
+        </form>
+        <p class="text-center"><a href="/admin/login.html" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Iniciar sesión</a></p>
+    </main>
+
+
+    <!-- bootstrap 5 -->
+    <script src="/assets/plugins/bootstrap5/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/assets/js/admin.js"></script>
+    <script src="/assets/js/admin-recuperar.js"></script>
+    <script src="/assets/js/form-validations.js"></script>
+
+</body>
+</html>

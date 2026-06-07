@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Rotten Apple</title>
+    
+    <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="assets/plugins/bootstrap5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/plugins/bootstrap5/css/bootstrap-icons.min.css">
+    
+    <link rel='stylesheet' href='assets/css/style.css'>
+    <link rel='stylesheet' href='assets/css/style-tablet.css'>
+    <link rel='stylesheet' href='assets/css/style-mobile.css'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+</head>
+<body id="registro">
+    
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/index.html">
+                🍏
+                ROTTEN APPLE
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    
+                <div class="ms-auto">
+                    <a class="btn btn-primary" href="/registro.html">
+                        Regístrate
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="page-content container">
+
+        <div class="row">
+            <div class="col col-12 col-md-6 mx-auto">
+
+                <h2 class="text-titulo mb-3">Regístrate</h2>
+    
+                <form novalidate id="form-registro">
+                    
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-nombre">
+                            Nombre <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="text" class="form-control" id="txt-nombre" placeholder="Ingrese su nombre" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-usuario">
+                            Nombre de usuario <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="text" class="form-control" id="txt-usuario" placeholder="Ingrese un nombre de usuario" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-correo">
+                            Correo electrónico <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="email" class="form-control" id="txt-correo" placeholder="Ingrese correo electrónico" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-pass">
+                            Contraseña <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="password" class="form-control" id="txt-pass" placeholder="Ingrese contraseña" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-re-pass">
+                            Repita la contraseña <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="password" class="form-control" id="txt-re-pass" placeholder="Repita la contraseña" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-fecha-nacimiento">
+                            Fecha de nacimiento <i class="bi bi-asterisk"></i>
+                        </label>
+                        <input type="date" class="form-control" id="txt-fecha-nacimiento" placeholder="Ingrese su fecha de nacimiento" required></input>
+                    </div>
+        
+                    <div class="mb-3">
+                        <label class="form-label" for="txt-direccion">Dirección</label>
+                        <input type="text" class="form-control" id="txt-direccion" placeholder="Ingrese dirección"></input>
+                    </div>
+
+                    <div class="alert alert-danger alert-dismissible fade alerta-form d-none" role="alert">
+                        <div class="alerta-contenido"></div>
+                    </div>
+                    
+                    <div class="container text-center">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-sm-4 mb-1">
+                                <button class="btn btn-primary w-100" type="submit">Enviar</button>
+                            </div>
+                            <div class="col-12 col-sm-4 mb-1">
+                                <button class="btn btn-secondary w-100" type="button" id="limpiar-form">Limpiar</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </section>
+    
+
+    
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4 class="footer-title text-color-secundario">ROTTEN APPLE</h4>
+                <p>Tu tienda de juegos de mesa favorita.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Categorías</h4>
+                <a href="#estrategia">Estrategia</a>
+                <a href="#cartas">Cartas</a>
+                <a href="#familiares">Familiares</a>
+                <a href="#deduccion">Deducción</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Ayuda</h4>
+                <a href="#">Contacto</a>
+                <a href="#">Envíos</a>
+                <a href="#">Términos</a>
+            </div>
+
+            <div class="footer-social">
+                <h4 class="footer-title">Redes</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Rotten Apple - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- bootstrap 5 -->
+    <script src="assets/plugins/bootstrap5/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="assets/js/registro.js"></script>
+    <script src="assets/js/form-validations.js"></script>
+</body>
+</html>

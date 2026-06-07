@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Rotten Apple</title>
+    
+    <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="assets/plugins/bootstrap5/css/bootstrap.min.css">
+    
+    <link rel='stylesheet' href='assets/css/style.css'>
+    <link rel='stylesheet' href='assets/css/style-tablet.css'>
+    <link rel='stylesheet' href='assets/css/style-mobile.css'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+</head>
+<body id="home">
+    
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/index.html">
+                🍏
+                ROTTEN APPLE
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="#estrategia">Estrategia</a>
+                    <a class="nav-link" href="#cartas">Cartas</a>
+                    <a class="nav-link" href="#familiares">Familiares</a>
+                    <a class="nav-link" href="#deduccion">Deducción</a>
+                </div>
+    
+                <div class="ms-auto">
+                    <a class="btn btn-primary" href="/registro.html">
+                        Regístrate
+                    </a>
+                    <a class="btn btn-secondary" href="/admin/dashboard.html">
+                        Backoffice
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="portada-carrusel" class="carousel slide shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="assets/imgs/portada.png" class="d-block w-100" alt="Portada">
+            </div>
+            <div class="carousel-item">
+                <img src="assets/imgs/portada.png" class="d-block w-100" alt="Portada">
+            </div>
+            <div class="carousel-item">
+                <img src="assets/imgs/portada.png" class="d-block w-100" alt="Portada">
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- categorías -->
+    <section class="container">        
+        <div class="row justify-content-md-center">
+            <div class="col col-md-auto col-6 p-2 text-center">
+                <a href="#estrategia" class="category">
+                    <img src="assets/imgs/estrategia.png" class="img-fluid object-fit-cover rounded-circle" alt="Juegos de Estrategia">
+                </a>
+            </div>
+            <div class="col col-md-auto col-6 p-2 text-center">
+                <a href="#cartas" class="category">
+                    <img src="assets/imgs/cartas.png" class="img-fluid object-fit-cover rounded-circle" alt="Juegos de Cartas">
+                </a>
+            </div>
+            <div class="col col-md-auto col-6 p-2 text-center">
+                <a href="#familiares" class="category">
+                    <img src="assets/imgs/familiares.png" class="img-fluid object-fit-cover rounded-circle" alt="Juegos Familiares">
+                </a>
+            </div>
+            <div class="col col-md-auto col-6 p-2 text-center">
+                <a href="#deduccion" class="category">
+                    <img src="assets/imgs/deduccion.png" class="img-fluid object-fit-cover rounded-circle" alt="Juegos de Deducción">
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- estrategia -->
+    <section id="estrategia" class="products-section">
+        <div class="container">
+            <h2 class="text-titulo">🎲 <span class="font-italic">ESTRATEGIA</span> 🎲</h2>
+
+            <div class="product-carousel">
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/ajedrez.png" alt="Ajedrez">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Ajedrez</a></span>
+                        <p class="product-description">Juego de estrategia clásico donde dos jugadores enfrentan sus piezas para dar jaque mate al rey rival.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/catan.png" alt="Catan">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Catan</a></span>
+                        <p class="product-description">Juego de estrategia y comercio donde debes construir aldeas, caminos y negociar recursos para expandirte.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/risk.png" alt="Risk">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Risk</a></span>
+                        <p class="product-description">Juego de conquista mundial en el que los jugadores luchan por dominar territorios y continentes.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- cartas -->
+    <section id="cartas" class="products-section">
+        <div class="container">
+            <h2 class="text-titulo">🃏 <span class="font-italic">CARTAS</span> 🃏</h2>
+
+            <div class="product-carousel">
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/uno.png" alt="UNO">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">UNO</a></span>
+                        <p class="product-description">Juego de cartas rápido y divertido donde debes quedarte sin cartas antes que los demás usando colores y habilidades especiales.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/exploding-kittens.png" alt="Exploding Kittens">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Exploding Kittens</a></span>
+                        <p class="product-description">Juego de cartas caótico y humorístico donde debes evitar explotar mientras saboteas a otros jugadores.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/cards-against-humanity.png" alt="Cards Against Humanity">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Cards Against Humanity</a></span>
+                        <p class="product-description">Juego de cartas para adultos basado en humor negro y respuestas absurdas a distintas frases.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- familiares -->
+    <section id="familiares" class="products-section">
+        <div class="container">
+            <h2 class="text-titulo">👨‍👩‍👧 <span class="font-italic">FAMILIARES</span> 👨‍👩‍👧</h2>
+
+            <div class="product-carousel">
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/monopoly.png" alt="Monopoly">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Monopoly</a></span>
+                        <p class="product-description">Clásico juego de compra y venta de propiedades donde el objetivo es hacer quebrar a tus oponentes.</p>
+                        <span class="product-price">$ 10.000</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/jenga.png" alt="Jenga">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Jenga</a></span>
+                        <p class="product-description">Juego de habilidad y equilibrio donde los jugadores retiran bloques de una torre sin derribarla.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/pictionary.png" alt="Pictionary">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Pictionary</a></span>
+                        <p class="product-description">Juego de dibujo y adivinanzas en equipo donde debes representar palabras mediante ilustraciones rápidas.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- deducción -->
+    <section id="deduccion" class="products-section">
+        <div class="container">
+            <h2 class="text-titulo">🕵️ <span class="font-italic">DEDUCCIÓN</span> 🕵️</h2>
+
+            <div class="product-carousel">
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/clue.png" alt="Clue">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Clue</a></span>
+                        <p class="product-description">Juego de misterio y deducción donde debes descubrir quién cometió el crimen, con qué arma y en qué lugar.</p>
+                        <span class="product-price">$ 10.000</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/deception-murder-hong-kong.png" alt="Deception: Murder in Hong Kong">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Deception: Murder in Hong Kong</a></span>
+                        <p class="product-description">Juego de deducción social donde un jugador es el asesino y los demás deben resolver el caso usando pistas.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="carousel-img">
+                        <img class="product-img" src="assets/imgs/productos/mysterium.png" alt="Mysterium">
+                    </div>
+                    <div class="carousel-detail">
+                        <span class="product-name"><a href="#">Mysterium</a></span>
+                        <p class="product-description">Juego cooperativo de misterio donde un fantasma se comunica mediante visiones para ayudar a resolver un asesinato.</p>
+                        <span class="product-price">$ 10.000 <span class="price-before">$ 11.000</span></span>
+                        <span class="product-discount">- 10%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4 class="footer-title text-color-secundario">ROTTEN APPLE</h4>
+                <p>Tu tienda de juegos de mesa favorita.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Categorías</h4>
+                <a href="#estrategia">Estrategia</a>
+                <a href="#cartas">Cartas</a>
+                <a href="#familiares">Familiares</a>
+                <a href="#deduccion">Deducción</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Ayuda</h4>
+                <a href="#">Contacto</a>
+                <a href="#">Envíos</a>
+                <a href="#">Términos</a>
+            </div>
+
+            <div class="footer-social">
+                <h4 class="footer-title">Redes</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Rotten Apple - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- bootstrap 5 -->
+    <script src="assets/plugins/bootstrap5/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

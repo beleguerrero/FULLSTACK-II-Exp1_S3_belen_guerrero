@@ -1,0 +1,19 @@
+
+@media screen and (max-width: 480px) {
+
+    section {
+        margin-bottom: 50px!important;
+    }
+
+    .product-carousel {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / 3;
+    }
+}

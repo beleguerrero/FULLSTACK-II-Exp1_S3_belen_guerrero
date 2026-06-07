@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="/assets/plugins/bootstrap5/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/assets/css/admin-style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+</head>
+<body id="login" class="d-flex align-items-center py-4 bg-body-tertiary">
+
+    <main class="main-login w-100 m-auto">
+        <form id="form-login">
+            <h3 class="mb-4 fw-bold">🍏 ROTTEN APPLE</h3>
+            
+            <p class="h5 mb-3 fw-normal">Inicie sesión</p>
+
+            <div class="form-floating mb-1">
+                <input type="email" class="form-control" id="txt-correo" placeholder="Ingrese correo">
+                <label for="txt-correo">Correo</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="txt-pass" placeholder="Ingrese contraseña">
+                <label for="txt-pass">Contraseña</label>
+            </div>
+
+            <div class="alert alert-danger alert-dismissible fade alerta-form d-none" role="alert">
+                <div class="alerta-contenido"></div>
+            </div>
+            
+            <button class="w-100 btn btn-lg btn-primary" type="submit">Ingresar</button>
+        </form>
+
+        <div class="card text-bg-light my-3">
+            <div class="card-body">
+                Usuario de prueba <br>
+                - Correo: <code>admin@rottenapple.cl</code><br>
+                - Contraseña: <code>Admin123*</code>
+            </div>
+        </div>
+
+        <p class="text-center"><a href="/admin/recuperar.html" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Recuperar contraseña</a></p>
+
+    </main>
+
+
+    <!-- bootstrap 5 -->
+    <script src="/assets/plugins/bootstrap5/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/assets/js/admin.js"></script>
+    <script src="/assets/js/admin-login.js"></script>
+    <script src="/assets/js/form-validations.js"></script>
+
+</body>
+</html>
